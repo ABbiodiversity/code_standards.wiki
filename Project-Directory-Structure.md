@@ -1,4 +1,4 @@
-Project Directory Structure
+## Project Directory Structure
 
 Data, code, and output files should be organized within a well-structured directory. For example:
 
