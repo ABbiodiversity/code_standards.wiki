@@ -1,4 +1,4 @@
-## 3. Documenting Code
+## Documenting Code
 
 Proper documentation is crucial for ensuring code reproducibility. It allows colleagues and reviewers to fully understand your rationale, methods, and outputs. While there are many ways to document code, here are some recomendations:
 
